@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>OT 13 - Desafio JavaScript 02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Desafio OT 13 - Prática Interativa</h1>
+
+  <section>
+    <h2>1️⃣ Soma de Dois Valores + 5</h2>
+    <button onclick="executarSomaSimples()">Executar Soma</button>
+  </section>
+
+  <section>
+    <h2>2️⃣ Variável sem Valor + Função</h2>
+    <input type="number" id="novoValor" placeholder="Digite um novo valor">
+    <br>
+    <button onclick="executarAtualizacao()">Atualizar Variável</button>
+  </section>
+
+  <section>
+    <h2>3️⃣ Função com 3 Argumentos</h2>
+    <input type="number" id="multiA" placeholder="Valor A">
+    <input type="number" id="multiB" placeholder="Valor B">
+    <input type="number" id="multiC" placeholder="Valor C">
+    <br>
+    <button onclick="executarMultiplicacao()">Multiplicar e Somar</button>
+  </section>
+
+  <section>
+    <h2>4️⃣ Função com Comportamento Flexível</h2>
+    <button onclick="testarComportamentos()">Executar Testes</button>
+  </section>
+
+  <div id="saida"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
